@@ -58,7 +58,7 @@ Access token dan refresh token dikirim melalui **HttpOnly cookies**, sehingga fr
 ### 1. Clone Repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/zuLmeister/laravel-13-boilerplate.git
 cd laravel-13-boilerplate
 ```
 
